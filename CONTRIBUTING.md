@@ -2,24 +2,38 @@
 
 Panduan singkat penulisan commit message.
 
-## Format Commit
+---
 
+## 📝 Format Commit
+
+```
 <type>: <pesan singkat>
+```
 
-## Jenis Commit
+---
 
--    feat : menambah fitur baru
--    fix : memperbaiki bug
--    docs : perubahan dokumentasi
--    style : format kode (tanpa ubah logika)
--    refactor : perapihan struktur kode
--    chore : pekerjaan maintenance
+## 🗂️ Jenis Commit
 
-## Contoh Commit
+| Type       | Penjelasan                        |
+|------------|-----------------------------------|
+| `feat`     | Menambah fitur baru               |
+| `fix`      | Memperbaiki bug                   |
+| `docs`     | Perubahan dokumentasi             |
+| `style`    | Format kode tanpa ubah logika     |
+| `refactor` | Perapihan struktur kode           |
+| `chore`    | Pekerjaan maintenance             |
 
+---
+
+## ✅ Contoh Commit
+
+```
 feat: tambah halaman profil
 fix: error session null
 refactor: rapikan helper image
 docs: update README
+```
 
-Gunakan pesan yang singkat, jelas, dan konsisten.
+---
+
+Gunakan pesan yang **singkat, jelas, dan konsisten**.
